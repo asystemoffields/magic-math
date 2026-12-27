@@ -24,10 +24,9 @@ import webbrowser
 from http.server import ThreadingHTTPServer
 
 from .web import EventHub, AppState, make_handler
-from .sample import load_model
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CHAT_HTML = os.path.join(os.path.dirname(HERE), "app", "chat.html")
+CHAT_HTML = os.path.join(HERE, "app", "chat.html")
 
 
 def find_checkpoint(ckpt: str | None = None, preset: str | None = None,
@@ -58,6 +57,7 @@ def serve_chat(ckpt: str | None = None, preset: str | None = None,
                open_browser: bool = True, out_dir: str = "out"):
     path = find_checkpoint(ckpt, preset, out_dir)
     print(f"loading {path} …")
+    from .sample import load_model
     model, tok, device = load_model(path)
 
     state = AppState(EventHub())

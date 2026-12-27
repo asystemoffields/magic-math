@@ -122,8 +122,8 @@ magicmath/
   web.py        the local dashboard (stdlib http.server + SSE, no framework)
   chat.py       the playground server for an already-trained model
   notebook.py   the live matplotlib chart for Colab
-app/index.html  the training dashboard front-end (vanilla JS + canvas, no deps)
-app/chat.html   the playground front-end (prompt your trained model)
+  app/index.html  the training dashboard front-end (vanilla JS + canvas, no deps)
+  app/chat.html   the playground front-end (prompt your trained model)
 notebooks/      the Colab "Run all" notebook
 run.bat / run.sh    one-click local setup + train
 chat.bat / chat.sh  open the playground for your trained model

@@ -30,7 +30,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-INDEX_HTML = os.path.join(os.path.dirname(HERE), "app", "index.html")
+INDEX_HTML = os.path.join(HERE, "app", "index.html")
 
 
 class EventHub:
